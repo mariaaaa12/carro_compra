@@ -1,0 +1,14 @@
+services:
+  angular-app:
+    build:
+      context: .
+    container_name: carrito-compras-app-container
+    ports:
+      - "4200:80"  
+    networks:
+      - app-network
+    restart: always
+
+networks:
+  app-network:
+    driver: bridge
